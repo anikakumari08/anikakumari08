@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi I'm Anika
+## Data Engineer
 
-<!--
-**anikakumari08/anikakumari08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About me
+Data Engineer with hands-on experience in designing and building scalable, production-ready data pipelines.
+Focused on writing efficient, reliable, and maintainable code with a strong emphasis on performance tuning, modular design, and real-world data challenges. Experienced in transforming complex data into structured, actionable datasets that support analytics and decision-making.
 
-Here are some ideas to get you started:
+### Core Skills
+• PySpark & Distributed Data Processing
+• SQL & Data Modeling
+• ETL Pipeline Development
+• Databricks & Cloud-Based Workflows
+• Python for Data Engineering
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Highlights
+• Focus on scalability, performance, and clean architecture
+• Production-oriented and modular code structure
+• Emphasis on data quality and validation
+• Practical, real-world use cases
+
